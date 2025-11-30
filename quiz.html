@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quiz</title>
+</head>
+<body style="background:lightgray;font-family:Arial;margin:0;padding:0;">
+    <div style="width:600px;background:white;margin:60px auto;padding:30px;border-radius:10px;text-align:center;">
+        <h2 id="qnum" style="margin-bottom:15px;"></h2>
+        <p id="question" style="margin-bottom:20px;"></p>
+        <div id="options" style="margin-bottom:20px;"></div>
+        <button id="nextBtn" onclick="nextQ()" 
+        style="padding:10px 20px;background:lightsalmon;color:white;border:none;border-radius:5px;cursor:pointer;margin-top:15px;">
+    Next
+</button>
+    </div>
+    <script src="questions.js"></script>
+    <script src="logic.js"></script>
+    <script>
+        startQuiz();
+    </script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quiz Quest - Sign In</title>
+</head>
+<body style="background:lightsalmon;font-family:Arial;margin:0;padding:0;">
+    <h1 style="text-align:center;color:white;margin-top:40px;font-size:35px;">Quiz Quest</h1>
+    <div style="width:360px;background:white;margin:60px auto;padding:25px;border-radius:10px;text-align:center;">
+        <h2 style="margin-bottom:20px;">Sign In</h2>
+        <input id="email" placeholder="Email"
+               style="width:80%;padding:10px;margin-top:10px;border-radius:5px;border:1px solid gray;">
+        <input id="pass" type="password" placeholder="Password"
+               style="width:80%;padding:10px;margin-top:10px;border-radius:5px;border:1px solid gray;">
+        <button onclick="goQuiz()"
+                style="padding:10px 20px;background:lightsalmon;color:white;border:none;border-radius:5px;margin-top:15px;cursor:pointer;">
+            Sign In
+        </button>
+        <div style="background:lightgray;margin-top:20px;padding:15px;border-radius:5px;font-size:14px;color:black;text-align:left;">
+            <b>Precautions:</b><br>
+            • Check your equipment (camera, microphone, headphones) in advance.<br>
+            • Ensure stable internet connection and uninterrupted power supply.<br>
+            • Choose a quiet, private workspace free from distractions.<br>
+            • Remain visible in the camera's view at all times, with your face clearly lit and centered.<br>
+            • Do not wear sunglasses, headphones (unless allowed), or smartwatches.<br>
+            • Do not switch tabs or windows during the quiz.<br>
+            • Keep your webcam and microphone on throughout the test.<br>
+            • Do not refresh or close the browser during the test.
+        </div>
+    </div>
+    <script>
+        function goQuiz() {
+            window.location.href = "quiz.html";
+        }
+    </script>
+</body>
+</html>

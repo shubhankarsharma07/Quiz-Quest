@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Your Score</title>
+<style>
+body{
+    background:lightsalmon;
+    font-family:Arial;
+    color:white;
+    text-align:center;
+    margin-top:150px;
+}
+h1{
+    font-size:60px;
+}
+button{
+    padding:10px 20px;
+    background:white;
+    color:lightsalmon;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+button:hover{background:lightgray;}
+</style>
+</head>
+<body>
+<h2>Your Score</h2>
+<h1 id="showscore">Loading...</h1>
+<script>
+    const urlParams = new URLSearchParams(window.location.search);
+    const score = urlParams.get('score');
+    if (score === null) {
+        document.getElementById("showscore").innerText = "No score found";
+    } else {
+        document.getElementById("showscore").innerText = score + " / 15";
+    }
+</script>
+</body>
+</html>
